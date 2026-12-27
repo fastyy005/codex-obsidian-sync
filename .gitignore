@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.sqlite*
+*.jsonl
+.env
+Codex Chats/
+
